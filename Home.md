@@ -96,6 +96,7 @@ The only permission is dtltraders.admin.
 
 Starting from 6.0.0:
 These are stored and can be changed inside the permissions.yml file:
+
 Spoiler: permissions.yml
 ```yml
 wildcards:
@@ -145,3 +146,43 @@ inventories:
         tradable: "dtltraders.inv.items.tradable"
         commands: "dtltraders.inv.items.static"
         trade: "dtltraders.inv.items.static"```
+
+**⇲ Hyperlinks:**
+- [Documentation](https://dev.bukkit.org/projects/dtltraders/pages/description-500-and-higher)
+- [Old documentation](https://dev.bukkit.org/projects/dtltraders/pages/description2-4-4-2-5)
+- [Older versions](https://dev.bukkit.org/projects/dtltraders/files)
+- [Bukkit page](https://dev.bukkit.org/projects/dtltraders)
+- [Old Sourcecode](https://github.com/Dandielo/dtlTraders/) (Old version of dtlTraders (V3.4.2)) (Recreation version V5+ hasn't been published)
+
+**▶ Video tutorial:**
+This is a tutorial we made for dtlTraders 'V5.0.0' and above, we guide you there for a fresh installation and how to setup a shop ingame:
+English tutorial:
+
+https://www.youtube.com/watch?v=E7Uc4QMFL78
+
+Spanish tutorial:
+​https://www.youtube.com/watch?v=g4F3wK-AHPs
+
+**☊ Versions:**
+Did you know that dtlTraders(Plus) V5.0.0 and above supports bukkit/spigot version 1.8 - 1.15.x ?
+If you need a older version than 1.8 you can download it: [here](https://dev.bukkit.org/projects/dtltraders/files)
+We only give support for versions started with V5.0.0 !
+
+
+**✉ Contact or Issues:**
+For questions or suggestions:
+- PM me
+- Join Discord channel: https://discord.gg/fyabsMF
+- Create an issue on [the Github Issue tracker](https://github.com/MineVid/dtlTraders-plus-/issues)
+
+**For issues:**
+Issues tracker on [Github](https://github.com/MineVid/dtlTraders-plus-/issues)
+
+*＊ Mention:**
+1. Plugin started by dandielo
+2. Continued by samyratchet (Degitise)
+3. TheWGBbroz recreated dtlTraders commissioned
+4. Maintained by Minevid under Degitise
+5. Grows on features and as favorite trade plugin thanks to the community giving there feedbacks, suggestions and involvement on updates
+
+Be also part of the progress by joining our [discord channel](https://discord.gg/fyabsMF)
