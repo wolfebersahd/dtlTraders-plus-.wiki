@@ -145,7 +145,8 @@ inventories:
         static: "dtltraders.inv.items.static"
         tradable: "dtltraders.inv.items.tradable"
         commands: "dtltraders.inv.items.static"
-        trade: "dtltraders.inv.items.static"```
+        trade: "dtltraders.inv.items.static"
+```
 
 **⇲ Hyperlinks:**
 - [Documentation](https://dev.bukkit.org/projects/dtltraders/pages/description-500-and-higher)
