@@ -1,4 +1,4 @@
-(https://www.spigotmc.org/attachments/dltraders-transparent-with-cloud-watermark-8bit-png.466015/)
+![](https://www.spigotmc.org/attachments/dltraders-transparent-with-cloud-watermark-8bit-png.466015/)
 
 dtlTraders was created to easily setup admin shops for your server.
 Make and manage your shops with a GUI. Seriously, no hassle with configs and commands ;)
